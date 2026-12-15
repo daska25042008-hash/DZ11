@@ -1,5 +1,6 @@
 namespace DZ11
 {
+    [BuildingDeveloperInfo("Даша", "Казанский федеральный университет")]
     public class Building
     {
         private static int count = 0;
