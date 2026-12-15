@@ -22,10 +22,16 @@ class Program
         Console.WriteLine("Тип счета: " + b.Type);
         Console.WriteLine("Владелец: " + b.Holder);
         Console.WriteLine("Операция успешна: " + result);
-        Console.WriteLine("Операции первого счета:");
+        Console.WriteLine("История операций первого счета:");
         a.ShowTransactions();
-        Console.WriteLine("Операции второго счета:");
+        Console.WriteLine("История операций второго счета:");
         b.ShowTransactions();
+        Console.WriteLine("Проверка индексатора:");
+        Console.WriteLine("Первая операция первого счета:");
+        Console.WriteLine("Дата: " + a[0].Date);
+        Console.WriteLine("Сумма: " + a[0].Amount);
+        Console.WriteLine("Первая операция второго счета:");
+        Console.WriteLine("Дата: " + b[0].Date);
+        Console.WriteLine("Сумма: " + b[0].Amount);
     }
 }
-

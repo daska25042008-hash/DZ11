@@ -18,6 +18,15 @@ namespace DZ11
         {
             get { return type; }
         }
+        public BankTransaction this[int index]
+        {
+            get
+            {
+                if (index < 0 || index >= transactions.Count)
+                    throw new IndexOutOfRangeException("Неверный номер операции");
+                return (BankTransaction)transactions.ToArray()[index]!;
+            }
+        }
         private static int NextNum()
         {
             count++;
